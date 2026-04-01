@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #081120;
+  background: #f8fbff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top, rgba(36, 158, 255, 0.08), transparent 30%),
+    linear-gradient(180deg, #071120 0%, #10203d 38%, #f5f9ff 38%, #f8fbff 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #dbe7f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #249eff, #117fe6);
+  border-radius: 999px;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #9fdcff 45%, #73f0c4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.panel-gradient {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(244, 249, 255, 0.78)),
+    linear-gradient(145deg, rgba(36, 158, 255, 0.06), rgba(115, 240, 196, 0.08));
+}
+
+.hero-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.04)),
+    rgba(13, 27, 52, 0.55);
+  backdrop-filter: blur(20px);
+}
+
+.entity-people {
+  background: rgba(83, 191, 255, 0.18);
+  color: #0f64b6;
+}
+
+.entity-org {
+  background: rgba(115, 240, 196, 0.18);
+  color: #0d7f62;
+}
+
+.entity-date {
+  background: rgba(255, 207, 102, 0.24);
+  color: #996300;
+}
+
+.entity-location {
+  background: rgba(107, 114, 128, 0.18);
+  color: #374151;
+}
+
+.entity-claim {
+  background: rgba(255, 125, 125, 0.18);
+  color: #b42318;
+}
